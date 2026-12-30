@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-
+        scale=1.0">
+        <title>Weekly Timetable</title>
+        <style>
+        
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f1f5f3;
+                margin: 0;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items:center;
+            }
+            h2 {
+                color: #110101;
+                margin-bottom: 20px;
+            }
+            table {
+                width: 90%;
+                max-width: 1000px;
+                border-collapse: collapse;
+                background-color: #f8f4f4;
+                box-shadow: 0 4px 8px rgba(20, 20, 20, 0.1);
+            }
+            th, td {
+                border: 0px solid #fd0808;
+                padding: 12px 15px;
+                text-align: center;
+            }
+            th {
+                background-color: #0056b3;
+                color: white;
+                font-weight: bold;
+            }
+            .gli {
+                background-color: #dfa334;
+            }
+            .break {
+                background-color: #e2cc87;
+                font-weight: bold;
+                color: #856404;
+            }
+            .change {
+                background-color: rgb(230, 238, 7); 
+            }
+            .dm {
+                background-color: #7c1ff6;
+            }
+            .lm {
+                background-color: rgb(222, 199, 26);
+            }
+            .man {
+                background-color: rgb(225, 80, 80);
+            }
+            .oop {
+                background-color: #5ea1ea;
+            }
+            .mp 
+            {
+                background-color: greenyellow;
+            }
+            .ui {
+                background-color: #5ea1ea;
+            }
+            .day-col {
+                font-weight: bold;
+                background-color: #c5dbf7;
+            } 
+            
+        </style>
+
+    </head>
+
+    <body>
+
+        <h2>Weekly Schedule</h2>
+
+        <table>
+
+            <thead>
+                
+                <tr>
+
+                    <th>Day / Time</th>
+                    <th>08:55 - 09:45</th>
+                    <th>09:45 - 10:35</th>
+                    <th class="change">10:35 - 10:45</th>
+                    <th>10:45 - 11:35</th>
+                    <th>11:35 - 12:25</th>
+                    <th>12:25 - 01:15</th>
+                    <th class="change">01:15 - 02:10</th>
+                    <th>02:10 - 03:00</th>
+                    <th class="change">03:00 - 03:15</th>
+                    <th>03:15 - 04:00</th>
+                    <th>04:00 - 04:55</th>
+
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="day-col">Monday</td>
+                    <td class="dm">23MAT116-Discrete Mathematics </td>
+                    <td class="mp">23PHY115-Modern Physics </td>
+                    <td class="change" rowspan="7">Break </td>
+                    <td class="lm">23MAT117-Linear Algebra </td>
+                    <td>Counselling </td>
+                    <td class="ui">23CSE113 USER INTERFACE DESGIN </td>
+                    <td class="change" rowspan="7">Lunch </td>
+                    <td>Library </td>
+                    <td class="change" rowspan="7">Break </td>
+                    <td colspan="2">Sports </td>
+                </tr>
+
+                <tr>
+                    <td class="day-col">Tuesday</td>
+                    <td class="oop" colspan="2">23CSE111-Object Oriented Programming LAb-1 </td>
+                    <td class="lm">23MAT117-Linear Algebra </td>
+                    <td class="dm">23MAT116-Discrete Mathematics </td>
+                    <td class="gli">22ADM111-Glimpse of Glorious India </td>
+                    <td>Library </td>
+                    <td colspan="2">Sports </td>
+                </tr>
+
+                <tr>
+                    <td class="day-col">Wednseday</td>
+                    <td class="mp" colspan="2">23CSE113 USER INTERFACE DESGIN</td>
+                    <td class="oop">23CSE111-Object Oriented Programming </td>
+                    <td class="mp">23PHY115-Modern Physics </td>
+                    <td>Library </td>
+                    <td class="dm">23MAT116-Discrete Mathematics </td>
+                    <td class="dm">23MAT116-Discrete Mathematics </td>
+                    <td>Sports </td>
+                </tr>
+
+                <tr>
+                    <td class="day-col">Thursday</td>
+                    <td class="lm">23MAT117-Linear Algebra </td>
+                    <td class="man">23MEE115-Manufacturing Practice -LAB (BYOD) </td>
+                    <td  class="man" colspan="2">23MEE115-Manufacturing Practice -LAB (BYOD) </td>
+                    <td class="dm">23MAT116-Discrete Mathematics </td>
+                    <td class="oop">23CSE111-Object Oriented Programming </td>
+                    <td class="gli">22ADM111-Glimpse of Glorious India </td>
+                    <td>Library </td>
+                </tr>
+
+                <tr>
+                    <td class="day-col">Friday</td>
+                    <td class="mp">23PHY115-Modern Physics </td>
+                    <td class="oop">23CSE111-Object Oriented Programming </td>
+                    <td class="gli">22ADM111-Glimpse of Glorious India </td>
+                    <td class="mp">23CSE113 USER INTERFACE DESGIN</td>
+                    <td>Counselling </td>
+                    <td>Library </td>
+                    <td class="lm" colspan="10">23MAT117-Linear Algebra </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </body>
+
+</html>
